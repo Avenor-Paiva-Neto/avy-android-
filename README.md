@@ -1,8 +1,3 @@
-O problema foi que, ao copiar da resposta anterior, os blocos de código internos (```) fecharam o bloco principal antes da hora, fazendo com que o resto do texto fosse copiado como texto comum já renderizado em vez de código Markdown puro (perdendo tabelas, listas, cabeçalhos `#` e blocos `text`/`bash`).
-
-Para você conseguir copiar 100% íntegro sem que os blocos internos quebrem o botão de copiar, estou enviando abaixo usando **cerca de quatro crases (` ```` `)** por fora. É só clicar no botão de copiar no canto superior direito do bloco e colar direto no seu `README.md`:
-
-````markdown
 # Avy — Livestock Batch Management & Financial Ledger Platform
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.0+-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
