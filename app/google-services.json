@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "371627693251",
+    "project_id": "avys-io",
+    "storage_bucket": "avys-io.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371627693251:android:86e43c6b4dd07566263e76",
+        "android_client_info": {
+          "package_name": "io.avy.gerp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "371627693251-kts9bgqiq81tqhc84p3qcrafb86krqnk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "io.avy.gerp",
+            "certificate_hash": "32c9917252772b3ae1dead157d085c016c343045"
+          }
+        },
+        {
+          "client_id": "371627693251-m8pfjtn5q5jbh8nrcb33bd6u3vkrpbig.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlXw_UhUeN-Qtjg2VKIWzGPwD99WLK4iY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "371627693251-m8pfjtn5q5jbh8nrcb33bd6u3vkrpbig.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
