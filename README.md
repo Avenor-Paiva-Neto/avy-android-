@@ -202,4 +202,8 @@ Transparency is a core pillar of good architecture. The following enhancements a
 *Software Architect & Android Engineer*  
 
 [![GitHub](https://img.shields.io/badge/GitHub-Avenor--Paiva--Neto-181717?style=for-the-badge&logo=github)](https://github.com/Avenor-Paiva-Neto)
+
+
+<img width="2560" height="1440" alt="1" src="https://github.com/user-attachments/assets/a24e610b-8981-40da-ae5f-d7efab70278c" />
+
 ````
